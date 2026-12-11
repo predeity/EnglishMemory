@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { go } from '../App';
 import { STAGES, getPassage, type GrammarPoint, type Passage } from '../data';
 import { logStudy, toggleMemorized, useStore, today } from '../lib/store';
-import { canSpeak, speak, stopSpeaking } from '../lib/speech';
+import { canSpeak, getVoice, setVoice, speak, stopSpeaking, type VoiceKey } from '../lib/speech';
 
 type Level = 1 | 2 | 3 | 4;
 const LEVELS: { v: Level; label: string }[] = [
@@ -58,6 +58,7 @@ function StudyInner({ p }: { p: Passage }) {
   const [showGrammar, setShowGrammar] = useState(true);
   const [chunk, setChunk] = useState<number | 'all'>('all');
   const [rate, setRate] = useState(1);
+  const [voice, setVoiceState] = useState<VoiceKey>(getVoice);
   const [seed, setSeed] = useState(1);
   const [revealed, setRevealed] = useState<Set<string>>(new Set());
   const [note, setNote] = useState<GrammarPoint | null>(null);
@@ -111,14 +112,14 @@ function StudyInner({ p }: { p: Passage }) {
       return;
     }
     speak(
-      visibleSentences.map(i => p.sentences[i]),
+      visibleSentences.map(i => ({ passageId: p.id, index: i, text: p.sentences[i] })),
       rate,
       () => setPlaying(null),
       k => setPlaying(visibleSentences[k]),
     );
   };
 
-  const playOne = (i: number) => speak([p.sentences[i]], rate, () => setPlaying(null), () => setPlaying(i));
+  const playOne = (i: number) => speak([{ passageId: p.id, index: i, text: p.sentences[i] }], rate, () => setPlaying(null), () => setPlaying(i));
 
   return (
     <div className="page">
@@ -189,6 +190,27 @@ function StudyInner({ p }: { p: Passage }) {
                 <option value={1.25}>1.25×</option>
               </select>
             </label>
+            <div className="seg voice" aria-label="목소리">
+              {(
+                [
+                  ['f', '여자'],
+                  ['m', '남자'],
+                ] as const
+              ).map(([v, label]) => (
+                <button
+                  key={v}
+                  className={voice === v ? 'on' : ''}
+                  onClick={() => {
+                    stopSpeaking();
+                    setPlaying(null);
+                    setVoice(v);
+                    setVoiceState(v);
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
           </div>
         )}
       </div>
