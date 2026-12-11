@@ -1,0 +1,65 @@
+// 브라우저 음성 합성(TTS)과 음성 인식(Web Speech API)
+
+export const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
+
+function pickVoice(): SpeechSynthesisVoice | undefined {
+  const voices = speechSynthesis.getVoices().filter(v => v.lang.startsWith('en'));
+  return (
+    voices.find(v => v.lang === 'en-US' && /Samantha|Google US|Natural|Aria|Jenny/i.test(v.name)) ??
+    voices.find(v => v.lang === 'en-US') ??
+    voices[0]
+  );
+}
+
+export function speak(texts: string[], rate = 1, onEnd?: () => void, onSentence?: (i: number) => void) {
+  if (!canSpeak) return;
+  speechSynthesis.cancel();
+  const voice = pickVoice();
+  texts.forEach((t, i) => {
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = 'en-US';
+    if (voice) u.voice = voice;
+    u.rate = rate;
+    u.onstart = () => onSentence?.(i);
+    if (i === texts.length - 1) u.onend = () => onEnd?.();
+    speechSynthesis.speak(u);
+  });
+}
+
+export function stopSpeaking() {
+  if (canSpeak) speechSynthesis.cancel();
+}
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const Recognition: any =
+  typeof window !== 'undefined' ? (window as any).SpeechRecognition ?? (window as any).webkitSpeechRecognition : undefined;
+
+export const canListen = !!Recognition;
+
+export interface Listener {
+  stop: () => void;
+}
+
+/** 말하는 동안 인식 결과를 계속 넘겨 준다. 멈추면 onEnd 호출 */
+export function listen(onText: (text: string) => void, onEnd: (error?: string) => void): Listener {
+  const r = new Recognition();
+  r.lang = 'en-US';
+  r.continuous = true;
+  r.interimResults = true;
+  let finalText = '';
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  r.onresult = (e: any) => {
+    let interim = '';
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      const res = e.results[i];
+      if (res.isFinal) finalText += res[0].transcript + ' ';
+      else interim += res[0].transcript;
+    }
+    onText((finalText + interim).trim());
+  };
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  r.onerror = (e: any) => onEnd(e.error === 'not-allowed' ? '마이크 권한이 필요합니다' : e.error);
+  r.onend = () => onEnd();
+  r.start();
+  return { stop: () => r.stop() };
+}

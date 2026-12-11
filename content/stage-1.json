@@ -1,0 +1,366 @@
+[
+  {
+    "id": 1,
+    "stage": 1,
+    "topic": "일상·자기계발",
+    "title": "Never Too Late",
+    "sentences": [
+      "I used to think it was too late to learn the piano.",
+      "I'm forty-five, and I never had lessons as a child.",
+      "Last spring, my daughter left her old keyboard at my place.",
+      "One evening, I was sitting alone and pressed a few keys.",
+      "It sounded terrible, but I loved it.",
+      "Since then, I've been practicing for thirty minutes every night.",
+      "I've learned six songs so far.",
+      "My fingers still feel slow, and I make lots of mistakes.",
+      "But I'm enjoying every minute of it.",
+      "Now I know it's never too late to start."
+    ],
+    "translations": [
+      "나는 피아노를 배우기엔 너무 늦었다고 생각하곤 했다.",
+      "나는 마흔다섯 살이고, 어릴 때 레슨을 받아 본 적이 없다.",
+      "지난봄, 딸이 자기가 쓰던 키보드를 우리 집에 두고 갔다.",
+      "어느 저녁, 나는 혼자 앉아 있다가 건반 몇 개를 눌러 보았다.",
+      "소리는 끔찍했지만, 나는 그게 너무 좋았다.",
+      "그때부터 나는 매일 밤 30분씩 연습해 오고 있다.",
+      "지금까지 여섯 곡을 익혔다.",
+      "손가락은 여전히 느리고, 실수도 많이 한다.",
+      "하지만 나는 매 순간을 즐기고 있다.",
+      "이제 나는 시작하기에 너무 늦은 때란 없다는 걸 안다."
+    ],
+    "chunks": [[1, 3], [4, 7], [8, 10]],
+    "grammar": [
+      {"expr": "I used to think", "note": "used to: 과거의 습관·상태(지금은 아님)", "unit": 18},
+      {"expr": "I was sitting", "note": "과거진행: 그때 진행 중이던 동작", "unit": 6},
+      {"expr": "I've been practicing", "note": "현재완료진행: 과거부터 지금까지 계속", "unit": 9},
+      {"expr": "I've learned six songs", "note": "현재완료: 지금까지 이룬 결과", "unit": 7},
+      {"expr": "I'm enjoying", "note": "현재진행: 요즘 진행 중인 상황", "unit": 1}
+    ]
+  },
+  {
+    "id": 2,
+    "stage": 1,
+    "topic": "직장·업무",
+    "title": "My First Team",
+    "sentences": [
+      "I've been working at the same company for eight years.",
+      "Until last month, I'd never led a team before.",
+      "Then my manager asked me to run a new project.",
+      "I was nervous because I didn't know most of the team.",
+      "At our first meeting, nobody was talking, and I felt awful.",
+      "So now I start every meeting with a short coffee chat.",
+      "People are opening up more these days.",
+      "We've already finished the first stage, two weeks early.",
+      "I'm learning that good leaders listen first."
+    ],
+    "translations": [
+      "나는 같은 회사에서 8년째 일하고 있다.",
+      "지난달까지 나는 팀을 이끌어 본 적이 한 번도 없었다.",
+      "그러다 매니저가 나에게 새 프로젝트를 맡아 달라고 했다.",
+      "팀원 대부분을 몰랐기 때문에 나는 긴장했다.",
+      "첫 회의에서 아무도 말을 하지 않아서 기분이 정말 안 좋았다.",
+      "그래서 지금은 모든 회의를 짧은 커피 타임으로 시작한다.",
+      "요즘 사람들이 점점 더 마음을 열고 있다.",
+      "우리는 벌써 첫 단계를 2주 일찍 끝냈다.",
+      "나는 좋은 리더는 먼저 듣는다는 것을 배우고 있다."
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 9]],
+    "grammar": [
+      {"expr": "I've been working at the same company for eight years", "note": "현재완료진행 + for: 기간 동안 계속", "unit": 9},
+      {"expr": "I'd never led", "note": "과거완료: 과거 시점 이전의 경험", "unit": 15},
+      {"expr": "nobody was talking", "note": "과거진행: 그 순간의 상황 묘사", "unit": 6},
+      {"expr": "I start every meeting", "note": "현재시제: 반복되는 습관", "unit": 2},
+      {"expr": "We've already finished", "note": "현재완료 + already: 이미 완료", "unit": 7}
+    ]
+  },
+  {
+    "id": 3,
+    "stage": 1,
+    "topic": "여행·외국 생활",
+    "title": "Lost in Lisbon",
+    "sentences": [
+      "Last summer, I spent two weeks in Lisbon by myself.",
+      "On the second day, I was walking up a steep hill when my phone died.",
+      "I'd left my charger at the hotel.",
+      "I didn't know where I was, and I couldn't speak Portuguese.",
+      "An old man saw me and asked if I needed help.",
+      "He walked me all the way back to my hotel.",
+      "By the time we arrived, we'd been chatting for an hour, mostly with our hands.",
+      "I've traveled to many cities since then.",
+      "But I've never met anyone kinder."
+    ],
+    "translations": [
+      "지난여름, 나는 혼자 리스본에서 2주를 보냈다.",
+      "둘째 날, 가파른 언덕을 걸어 올라가고 있을 때 휴대폰이 꺼졌다.",
+      "충전기는 호텔에 두고 온 상태였다.",
+      "나는 내가 어디 있는지 몰랐고, 포르투갈어도 할 줄 몰랐다.",
+      "한 노인이 나를 보고 도움이 필요한지 물었다.",
+      "그는 호텔까지 내내 나와 함께 걸어 주었다.",
+      "도착할 무렵 우리는 한 시간째 대부분 손짓으로 이야기를 나누고 있었다.",
+      "그 후로 나는 많은 도시를 여행했다.",
+      "하지만 그보다 더 친절한 사람은 만나 본 적이 없다."
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 9]],
+    "grammar": [
+      {"expr": "I was walking up a steep hill when my phone died", "note": "과거진행 + when 과거: 진행 중 일어난 일", "unit": 6},
+      {"expr": "I'd left my charger", "note": "과거완료: 그보다 더 이전에 한 일", "unit": 15},
+      {"expr": "we'd been chatting for an hour", "note": "과거완료진행: 과거 시점까지 계속", "unit": 16},
+      {"expr": "I've traveled to many cities", "note": "현재완료: 지금까지의 경험", "unit": 7},
+      {"expr": "I've never met anyone kinder", "note": "현재완료 + never: 경험 없음", "unit": 8}
+    ]
+  },
+  {
+    "id": 4,
+    "stage": 1,
+    "topic": "취미·문화",
+    "title": "Saturday Bread",
+    "sentences": [
+      "I used to buy bread from the supermarket every week.",
+      "Then, during a long winter, I started baking my own.",
+      "My first loaf was a disaster.",
+      "It was as hard as a rock, and even my dog didn't want it.",
+      "I hadn't let the dough rise long enough.",
+      "I've baked almost every Saturday since then.",
+      "Right now, I'm trying a new recipe with olive oil and rosemary.",
+      "My kitchen smells amazing on weekends.",
+      "My neighbors often knock on my door around noon.",
+      "They know a fresh loaf is waiting."
+    ],
+    "translations": [
+      "나는 예전에 매주 슈퍼마켓에서 빵을 사곤 했다.",
+      "그러다 길었던 어느 겨울, 직접 빵을 굽기 시작했다.",
+      "내 첫 빵은 완전히 실패작이었다.",
+      "돌처럼 딱딱해서 우리 개조차 먹으려 하지 않았다.",
+      "반죽을 충분히 오래 부풀리지 않았던 것이다.",
+      "그 후로 나는 거의 매주 토요일마다 빵을 구워 왔다.",
+      "지금은 올리브유와 로즈마리를 넣은 새 레시피를 시도하고 있다.",
+      "주말이면 우리 부엌에서는 정말 좋은 냄새가 난다.",
+      "이웃들은 정오 무렵 자주 우리 집 문을 두드린다.",
+      "갓 구운 빵이 기다리고 있다는 걸 알기 때문이다."
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 10]],
+    "grammar": [
+      {"expr": "I used to buy", "note": "used to: 예전에 하던 습관", "unit": 18},
+      {"expr": "I hadn't let the dough rise", "note": "과거완료 부정: 그 전에 하지 않았던 일", "unit": 15},
+      {"expr": "I've baked almost every Saturday since then", "note": "현재완료 + since: 그때부터 지금까지", "unit": 12},
+      {"expr": "I'm trying a new recipe", "note": "현재진행: 지금 하고 있는 일", "unit": 1},
+      {"expr": "often knock", "note": "현재시제 + 빈도부사: 자주 하는 일", "unit": 2}
+    ]
+  },
+  {
+    "id": 5,
+    "stage": 1,
+    "topic": "일상·자기계발",
+    "title": "The Morning Walk",
+    "sentences": [
+      "For years, I used to check my phone the moment I woke up.",
+      "I always felt tired and stressed before breakfast.",
+      "Three months ago, I decided to change my routine.",
+      "Now I leave my phone in the kitchen at night.",
+      "Every morning, I go for a twenty-minute walk instead.",
+      "On the first day, I kept wondering what I was missing.",
+      "But it turns out the world can wait until eight o'clock.",
+      "I've been sleeping better, and I've lost three kilos.",
+      "These days, I'm actually looking forward to mornings."
+    ],
+    "translations": [
+      "몇 년 동안 나는 눈을 뜨자마자 휴대폰을 확인하곤 했다.",
+      "아침 식사 전부터 늘 피곤하고 스트레스를 받았다.",
+      "석 달 전, 나는 생활 습관을 바꾸기로 했다.",
+      "이제는 밤에 휴대폰을 부엌에 두고 잔다.",
+      "대신 매일 아침 20분씩 산책을 한다.",
+      "첫날에는 내가 무엇을 놓치고 있는지 계속 궁금했다.",
+      "하지만 알고 보니 세상은 8시까지 기다려 줄 수 있었다.",
+      "잠도 더 잘 자고 있고, 몸무게도 3킬로그램 빠졌다.",
+      "요즘은 오히려 아침이 기다려진다."
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 9]],
+    "grammar": [
+      {"expr": "I used to check my phone", "note": "used to: 과거의 반복 습관", "unit": 18},
+      {"expr": "I go for a twenty-minute walk", "note": "현재시제: 매일 하는 일상", "unit": 2},
+      {"expr": "what I was missing", "note": "과거진행: 그 당시 진행 중이던 일", "unit": 6},
+      {"expr": "I've been sleeping better", "note": "현재완료진행: 최근까지 계속된 변화", "unit": 9},
+      {"expr": "I've lost three kilos", "note": "현재완료: 지금 남아 있는 결과", "unit": 7},
+      {"expr": "I'm actually looking forward to", "note": "현재진행: 요즘의 상태", "unit": 1}
+    ]
+  },
+  {
+    "id": 6,
+    "stage": 1,
+    "topic": "직장·업무",
+    "title": "When the Projector Died",
+    "sentences": [
+      "Yesterday was one of the worst days of my career.",
+      "I was giving a big presentation to our clients when the projector stopped working.",
+      "I'd spent the whole week preparing my slides.",
+      "For a moment, I didn't know what to do.",
+      "Then I remembered my notes, and I just kept talking.",
+      "The clients were listening carefully, and they asked good questions.",
+      "This morning, my boss called me into her office.",
+      "She said they've already signed the contract.",
+      "I've given lots of presentations, but that one taught me the most."
+    ],
+    "translations": [
+      "어제는 내 커리어에서 최악의 날 중 하나였다.",
+      "고객들에게 중요한 발표를 하고 있는데 프로젝터가 고장 났다.",
+      "나는 일주일 내내 슬라이드를 준비했었다.",
+      "잠깐 동안 나는 어떻게 해야 할지 몰랐다.",
+      "그러다 메모가 생각나서 그냥 계속 말을 이어 갔다.",
+      "고객들은 주의 깊게 듣고 있었고, 좋은 질문도 했다.",
+      "오늘 아침, 상사가 나를 사무실로 불렀다.",
+      "그녀는 그들이 이미 계약서에 서명했다고 말했다.",
+      "나는 발표를 많이 해 봤지만, 그 발표에서 가장 많이 배웠다."
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 9]],
+    "grammar": [
+      {"expr": "I was giving a big presentation", "note": "과거진행: 사건이 일어난 배경", "unit": 6},
+      {"expr": "I'd spent the whole week", "note": "과거완료: 그 일 이전에 한 일", "unit": 15},
+      {"expr": "The clients were listening", "note": "과거진행: 그때의 장면 묘사", "unit": 6},
+      {"expr": "they've already signed", "note": "현재완료 + already: 이미 끝난 일", "unit": 7},
+      {"expr": "I've given lots of presentations", "note": "현재완료: 지금까지의 경험", "unit": 8}
+    ]
+  },
+  {
+    "id": 7,
+    "stage": 1,
+    "topic": "여행·외국 생활",
+    "title": "My First Year in Toronto",
+    "sentences": [
+      "I moved to Toronto a year ago for work.",
+      "Before I came here, I'd never seen real snow.",
+      "My first winter was a shock.",
+      "I was always wearing three sweaters, even indoors.",
+      "Back then, I used to hide in my apartment every weekend.",
+      "But I've been making an effort to go out more.",
+      "I've joined a hiking club, and I've met some wonderful people.",
+      "These days, I'm even learning to ice skate.",
+      "I still miss home sometimes, but Toronto feels like home too."
+    ],
+    "translations": [
+      "나는 1년 전 일 때문에 토론토로 이사했다.",
+      "여기 오기 전까지 나는 진짜 눈을 본 적이 없었다.",
+      "첫 겨울은 충격 그 자체였다.",
+      "나는 실내에서도 늘 스웨터를 세 벌씩 껴입고 있었다.",
+      "그때는 주말마다 아파트에 틀어박혀 있곤 했다.",
+      "하지만 요즘은 더 자주 밖에 나가려고 노력해 오고 있다.",
+      "등산 동호회에 가입했고, 멋진 사람들도 만났다.",
+      "요즘은 아이스 스케이트까지 배우고 있다.",
+      "아직도 가끔 고향이 그립지만, 토론토도 고향처럼 느껴진다."
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 9]],
+    "grammar": [
+      {"expr": "I'd never seen real snow", "note": "과거완료: 과거 시점 이전에 없던 경험", "unit": 15},
+      {"expr": "I used to hide", "note": "used to: 예전의 습관(지금은 아님)", "unit": 18},
+      {"expr": "I've been making an effort", "note": "현재완료진행: 최근 계속 해 온 일", "unit": 9},
+      {"expr": "I've joined a hiking club", "note": "현재완료: 현재까지 이어지는 결과", "unit": 7},
+      {"expr": "I'm even learning", "note": "현재진행: 요즘 하고 있는 일", "unit": 1}
+    ]
+  },
+  {
+    "id": 8,
+    "stage": 1,
+    "topic": "취미·문화",
+    "title": "The Book Club",
+    "sentences": [
+      "Two years ago, a coworker invited me to her book club.",
+      "I hadn't read a novel since university, so I almost said no.",
+      "The first book was long, and I didn't finish it in time.",
+      "Everyone was discussing the ending while I was sitting there silently.",
+      "Still, I enjoyed listening to their ideas.",
+      "Since then, I've read over twenty books with the group.",
+      "We meet on the last Friday of every month.",
+      "At the moment, we're reading a mystery set in Venice.",
+      "I can't put it down!"
+    ],
+    "translations": [
+      "2년 전, 한 동료가 나를 자기 독서 모임에 초대했다.",
+      "대학 졸업 후로 소설을 읽은 적이 없어서 하마터면 거절할 뻔했다.",
+      "첫 책은 길었고, 나는 제때 다 읽지 못했다.",
+      "모두가 결말에 대해 토론하는 동안 나는 조용히 앉아 있었다.",
+      "그래도 그들의 생각을 듣는 것이 즐거웠다.",
+      "그 후로 나는 모임과 함께 스무 권 넘게 읽었다.",
+      "우리는 매달 마지막 금요일에 모인다.",
+      "지금은 베네치아를 배경으로 한 추리 소설을 읽고 있다.",
+      "손에서 놓을 수가 없다!"
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 9]],
+    "grammar": [
+      {"expr": "I hadn't read a novel since university", "note": "과거완료: 그 시점까지 하지 않은 일", "unit": 15},
+      {"expr": "Everyone was discussing", "note": "과거진행: 동시에 진행되던 두 동작", "unit": 6},
+      {"expr": "I've read over twenty books", "note": "현재완료: 지금까지 해 온 양", "unit": 7},
+      {"expr": "We meet on the last Friday", "note": "현재시제: 정기적인 일정", "unit": 2},
+      {"expr": "we're reading", "note": "현재진행: 요즘 진행 중인 일", "unit": 1}
+    ]
+  },
+  {
+    "id": 9,
+    "stage": 1,
+    "topic": "일상·자기계발",
+    "title": "Learning to Swim",
+    "sentences": [
+      "I've always been afraid of water.",
+      "When I was a kid, I used to stay on the beach while my friends swam.",
+      "Last year, I finally signed up for adult swimming lessons.",
+      "On the first day, I was shaking before I even got in the pool.",
+      "The teacher was patient, and she never laughed at me.",
+      "I've been going to the pool twice a week since March.",
+      "Now I can swim fifty meters without stopping.",
+      "I'm still not fast, but I'm not afraid anymore."
+    ],
+    "translations": [
+      "나는 늘 물을 무서워했다.",
+      "어릴 때 친구들이 수영하는 동안 나는 해변에만 있곤 했다.",
+      "작년에 나는 마침내 성인 수영 강습에 등록했다.",
+      "첫날, 나는 수영장에 들어가기도 전에 떨고 있었다.",
+      "선생님은 인내심이 있었고, 한 번도 나를 비웃지 않았다.",
+      "나는 3월부터 일주일에 두 번씩 수영장에 다니고 있다.",
+      "이제 나는 쉬지 않고 50미터를 헤엄칠 수 있다.",
+      "아직 빠르지는 않지만, 더 이상 무섭지 않다."
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 8]],
+    "grammar": [
+      {"expr": "I've always been afraid", "note": "현재완료: 과거부터 지금까지의 상태", "unit": null},
+      {"expr": "I used to stay on the beach", "note": "used to: 어린 시절의 습관", "unit": 18},
+      {"expr": "I was shaking", "note": "과거진행: 그 순간 진행 중인 상태", "unit": 6},
+      {"expr": "I've been going to the pool", "note": "현재완료진행: 지금까지 계속 해 온 일", "unit": 9},
+      {"expr": "since March", "note": "since + 시작 시점", "unit": 12}
+    ]
+  },
+  {
+    "id": 10,
+    "stage": 1,
+    "topic": "직장·업무",
+    "title": "Working from Home",
+    "sentences": [
+      "When I started this job, I used to commute two hours a day.",
+      "I was always reading emails on the crowded train.",
+      "Last year, my company let us work from home three days a week.",
+      "At first, I didn't like it.",
+      "I'd worked in a busy office for years, so the silence felt strange.",
+      "But I've become much more productive.",
+      "I've been using my commuting time to exercise and cook.",
+      "Today, I'm working from a cafe near my apartment.",
+      "I hardly ever miss the train."
+    ],
+    "translations": [
+      "이 일을 시작했을 때 나는 하루에 두 시간씩 출퇴근하곤 했다.",
+      "나는 붐비는 기차 안에서 늘 이메일을 읽고 있었다.",
+      "작년에 회사가 일주일에 사흘은 재택근무를 하게 해 주었다.",
+      "처음에는 그게 마음에 들지 않았다.",
+      "몇 년 동안 북적이는 사무실에서 일해 왔기 때문에 조용함이 어색했다.",
+      "하지만 나는 훨씬 더 생산적으로 변했다.",
+      "출퇴근하던 시간을 운동하고 요리하는 데 쓰고 있다.",
+      "오늘은 집 근처 카페에서 일하고 있다.",
+      "그 기차가 그리운 적은 거의 없다."
+    ],
+    "chunks": [[1, 3], [4, 6], [7, 9]],
+    "grammar": [
+      {"expr": "I used to commute", "note": "used to: 예전에 반복하던 일", "unit": 18},
+      {"expr": "I was always reading emails", "note": "과거진행: 당시 늘 하던 장면", "unit": 6},
+      {"expr": "I'd worked in a busy office for years", "note": "과거완료: 과거 이전부터의 경험", "unit": 15},
+      {"expr": "I've been using", "note": "현재완료진행: 요즘 계속 해 오는 일", "unit": 9},
+      {"expr": "I'm working from a cafe", "note": "현재진행: 지금 이 순간의 일", "unit": 1},
+      {"expr": "I hardly ever miss", "note": "현재시제 + 빈도부사: 일반적 사실", "unit": 2}
+    ]
+  }
+]

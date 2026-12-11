@@ -1,0 +1,317 @@
+[
+ {"id":11,"stage":2,"topic":"일상·자기계발","title":"My Morning Experiment",
+  "sentences":[
+   "Starting next Monday, I'm going to wake up at six every day.",
+   "I've tried this before, but I could never keep it up.",
+   "This time, I'm not going to rely on my willpower alone.",
+   "I'll put my alarm clock on the other side of the room.",
+   "That way, I'll have to get out of bed to turn it off.",
+   "When the alarm goes off, I'll drink a glass of water right away.",
+   "Then I might go for a short walk around the block.",
+   "It won't be easy for the first week or so.",
+   "But if I can stick with it for a month, it'll become a habit."
+  ],
+  "translations":[
+   "다음 주 월요일부터 나는 매일 6시에 일어날 것이다.",
+   "전에도 시도해 봤지만, 한 번도 꾸준히 해내지 못했다.",
+   "이번에는 의지력에만 의존하지 않을 것이다.",
+   "알람 시계를 방 반대편에 둘 것이다.",
+   "그러면 알람을 끄려면 침대에서 나와야 할 것이다.",
+   "알람이 울리면, 바로 물 한 잔을 마실 것이다.",
+   "그런 다음 동네를 한 바퀴 짧게 산책할지도 모른다.",
+   "처음 일주일 정도는 쉽지 않을 것이다.",
+   "하지만 한 달 동안 꾸준히 할 수 있다면, 그것은 습관이 될 것이다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"I'm going to wake up","note":"be going to: 이미 결심한 계획","unit":20},
+   {"expr":"I could never keep it up","note":"could: 과거의 능력(못 했다)","unit":26},
+   {"expr":"I'll have to get out of bed","note":"will have to: 미래의 의무","unit":31},
+   {"expr":"When the alarm goes off","note":"when + 현재형으로 미래 표현","unit":25},
+   {"expr":"I might go","note":"might: 불확실한 미래 가능성","unit":29}
+  ]},
+ {"id":12,"stage":2,"topic":"직장·업무","title":"The Big Presentation",
+  "sentences":[
+   "I'm giving a presentation to our biggest client on Thursday morning.",
+   "My manager won't be there, so I'll have to handle all the questions myself.",
+   "I'm a bit nervous, but I think I'll be fine.",
+   "I've already finished the slides, so I needn't worry about those.",
+   "Tonight I'm going to practice the whole thing out loud twice.",
+   "This time tomorrow, I'll be rehearsing it again in the empty meeting room.",
+   "I should also prepare answers for any difficult questions they might ask.",
+   "By Thursday afternoon, I'll have finished the hardest part of my week.",
+   "Then I'm going to treat myself to a nice dinner."
+  ],
+  "translations":[
+   "나는 목요일 오전에 우리의 가장 큰 고객에게 발표를 한다.",
+   "매니저가 그 자리에 없을 거라서, 모든 질문을 내가 직접 처리해야 할 것이다.",
+   "조금 긴장되지만, 괜찮을 거라고 생각한다.",
+   "슬라이드는 이미 다 만들어서, 그것은 걱정할 필요가 없다.",
+   "오늘 밤 나는 전체 내용을 소리 내어 두 번 연습할 것이다.",
+   "내일 이맘때 나는 빈 회의실에서 그것을 다시 리허설하고 있을 것이다.",
+   "그들이 물어볼지도 모르는 어려운 질문에 대한 답도 준비해야 한다.",
+   "목요일 오후쯤이면 나는 이번 주의 가장 힘든 일을 끝냈을 것이다.",
+   "그러고 나서 나 자신에게 근사한 저녁을 대접할 것이다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"I'm giving a presentation","note":"현재진행형: 확정된 미래 일정","unit":19},
+   {"expr":"I needn't worry","note":"needn't: ~할 필요가 없다","unit":32},
+   {"expr":"I'll be rehearsing","note":"will be -ing: 미래 특정 시점에 진행 중","unit":24},
+   {"expr":"I should also prepare","note":"should: ~하는 게 좋다(조언·의무)","unit":33},
+   {"expr":"I'll have finished","note":"will have p.p.: 그때까지 완료","unit":24}
+  ]},
+ {"id":13,"stage":2,"topic":"여행·외국 생활","title":"Six Months in Madrid",
+  "sentences":[
+   "In March, I'm flying to Madrid to work for six months.",
+   "My manager asked me last week, and I said yes right away.",
+   "I'm going to take Spanish classes twice a week until I leave.",
+   "I'll probably make lots of mistakes at first, but that's okay.",
+   "Before then, I have to renew my passport and apply for a work visa.",
+   "A colleague in Madrid is helping me find a small flat near the office.",
+   "People there eat dinner really late, so my habits will change.",
+   "On weekends, I'm going to join a hiking group to meet people.",
+   "Six months might feel short, but I think it'll change me."
+  ],
+  "translations":[
+   "3월에 나는 6개월 동안 일하러 마드리드로 간다.",
+   "지난주에 매니저가 나에게 물었고, 나는 바로 좋다고 했다.",
+   "떠나기 전까지 일주일에 두 번 스페인어 수업을 들을 생각이다.",
+   "처음에는 아마 실수를 많이 하겠지만, 괜찮다.",
+   "그 전에 여권을 갱신하고 취업 비자를 신청해야 한다.",
+   "마드리드에 있는 동료가 회사 근처의 작은 집을 구하는 것을 도와주고 있다.",
+   "그곳 사람들은 저녁을 정말 늦게 먹으니, 내 습관도 바뀔 것이다.",
+   "주말에는 사람들을 만나려고 등산 모임에 가입할 생각이다.",
+   "6개월은 짧게 느껴질지도 모르지만, 그 시간이 나를 바꿔 놓을 것 같다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"I'm flying to Madrid","note":"현재진행형: 정해진 미래 일정","unit":19},
+   {"expr":"I'm going to take","note":"be going to: 미리 정한 계획","unit":20},
+   {"expr":"I'll probably make","note":"will probably: 미래에 대한 예측","unit":22},
+   {"expr":"I have to renew","note":"have to: ~해야 한다(의무)","unit":31},
+   {"expr":"Six months might feel short","note":"might: ~일지도 모른다(가능성)","unit":29}
+  ]},
+ {"id":14,"stage":2,"topic":"취미·문화","title":"My Old Guitar",
+  "sentences":[
+   "My sister gave me an old guitar for my birthday.",
+   "I couldn't play a single chord when I got it.",
+   "Now I can play about five simple songs.",
+   "My teacher says I must practice every day, even for just ten minutes.",
+   "She's right, of course, but my fingers still hurt a lot.",
+   "Next Saturday, our music school is holding a small concert.",
+   "I'm going to play one song in front of everyone.",
+   "I might make a few mistakes, but nobody will mind.",
+   "By next year, I'd love to be able to write my own songs."
+  ],
+  "translations":[
+   "여동생이 생일 선물로 오래된 기타를 주었다.",
+   "그것을 받았을 때 나는 코드 하나도 칠 수 없었다.",
+   "지금은 간단한 노래를 다섯 곡 정도 칠 수 있다.",
+   "선생님은 단 10분이라도 매일 연습해야 한다고 말한다.",
+   "물론 선생님 말이 맞지만, 내 손가락은 아직 많이 아프다.",
+   "다음 주 토요일에 우리 음악 학원에서 작은 콘서트를 연다.",
+   "나는 모든 사람 앞에서 한 곡을 연주할 것이다.",
+   "몇 번 실수할지도 모르지만, 아무도 신경 쓰지 않을 것이다.",
+   "내년쯤에는 내 노래를 직접 쓸 수 있으면 좋겠다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"I couldn't play","note":"couldn't: 과거에 할 수 없었다","unit":26},
+   {"expr":"I must practice","note":"must: 반드시 ~해야 한다","unit":31},
+   {"expr":"our music school is holding","note":"현재진행형: 예정된 미래 행사","unit":19},
+   {"expr":"I might make","note":"might: ~할지도 모른다","unit":29},
+   {"expr":"I'd love to be able to","note":"be able to: 조동사 뒤 능력 표현","unit":26}
+  ]},
+ {"id":15,"stage":2,"topic":"일상·자기계발","title":"Saving for a New Laptop",
+  "sentences":[
+   "I've decided I'm going to save money for a new laptop.",
+   "Mine is so slow that I can't even watch videos properly.",
+   "I don't need to buy coffee every morning, so I'll make it at home.",
+   "I'll also stop ordering takeout on weekdays.",
+   "If I save fifty dollars a week, I'll have enough by the summer.",
+   "It'll be hard to say no to my friends sometimes.",
+   "Maybe I should tell them about my plan.",
+   "They might even help me stay on track.",
+   "When I finally buy the laptop, I'll appreciate it much more."
+  ],
+  "translations":[
+   "나는 새 노트북을 사기 위해 돈을 모으기로 결심했다.",
+   "내 노트북은 너무 느려서 동영상도 제대로 볼 수 없다.",
+   "매일 아침 커피를 사 마실 필요는 없으니, 집에서 만들어 마실 것이다.",
+   "평일에는 배달 음식 주문도 그만둘 것이다.",
+   "일주일에 50달러씩 모으면, 여름쯤에는 충분한 돈이 생길 것이다.",
+   "가끔은 친구들의 제안을 거절하기가 힘들 것이다.",
+   "어쩌면 친구들에게 내 계획을 말해야 할 것 같다.",
+   "그들이 내가 계획대로 해 나가도록 도와줄지도 모른다.",
+   "마침내 노트북을 사게 되면, 그것을 훨씬 더 소중하게 여길 것이다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"I'm going to save","note":"be going to: 결심한 계획","unit":20},
+   {"expr":"I don't need to buy","note":"don't need to: ~할 필요 없다","unit":32},
+   {"expr":"If I save fifty dollars a week","note":"if + 현재형으로 미래 조건","unit":25},
+   {"expr":"I should tell them","note":"should: ~하는 게 좋겠다","unit":33},
+   {"expr":"They might even help","note":"might: ~할지도 모른다","unit":29}
+  ]},
+ {"id":16,"stage":2,"topic":"직장·업무","title":"Covering for a Colleague",
+  "sentences":[
+   "My colleague Mina is going on holiday tomorrow for two weeks.",
+   "While she's away, I'll be looking after her projects.",
+   "She's left me a long list of things I have to do.",
+   "Most of it looks simple, but I mustn't forget the monthly report.",
+   "It has to be sent to the head office by the twentieth.",
+   "If any problems come up, I'll try to solve them on my own.",
+   "I could email Mina, but I don't want to ruin her holiday.",
+   "I'm sure everything will be fine.",
+   "When she gets back, she'll find her desk exactly as she left it."
+  ],
+  "translations":[
+   "내 동료 미나는 내일부터 2주 동안 휴가를 간다.",
+   "그녀가 없는 동안 내가 그녀의 프로젝트를 맡아 처리하고 있을 것이다.",
+   "그녀는 내가 해야 할 일들의 긴 목록을 남겨 두었다.",
+   "대부분은 간단해 보이지만, 월간 보고서는 절대 잊어서는 안 된다.",
+   "그것은 20일까지 본사로 보내져야 한다.",
+   "어떤 문제라도 생기면, 나 혼자 해결해 보려고 할 것이다.",
+   "미나에게 이메일을 보낼 수도 있지만, 그녀의 휴가를 망치고 싶지는 않다.",
+   "분명 모든 일이 잘될 것이다.",
+   "그녀가 돌아오면, 자기 책상이 떠날 때 그대로인 것을 보게 될 것이다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"Mina is going on holiday tomorrow","note":"현재진행형: 정해진 미래 일정","unit":19},
+   {"expr":"I'll be looking after","note":"will be -ing: 그 기간 동안 진행 중","unit":24},
+   {"expr":"I mustn't forget","note":"mustn't: ~해서는 안 된다(금지)","unit":32},
+   {"expr":"It has to be sent","note":"have to: 외부 규칙에 의한 의무","unit":31},
+   {"expr":"I could email Mina","note":"could: ~할 수도 있다(선택지)","unit":27},
+   {"expr":"When she gets back","note":"when + 현재형으로 미래 표현","unit":25}
+  ]},
+ {"id":17,"stage":2,"topic":"여행·외국 생활","title":"The Early Train to Kyoto",
+  "sentences":[
+   "We're catching the early train to Kyoto tomorrow morning.",
+   "It leaves at six forty, so we'll have to get up before five.",
+   "We can't be late, because our tickets can't be changed.",
+   "The journey takes about three hours.",
+   "I'll probably sleep for most of it.",
+   "When we arrive, we're going to drop our bags at the hotel.",
+   "Then we'll visit a few temples before the crowds get too big.",
+   "My friend says we should try the tofu restaurant near the station.",
+   "It might be busy, but I'm sure it'll be worth the wait."
+  ],
+  "translations":[
+   "우리는 내일 아침 교토로 가는 이른 기차를 탄다.",
+   "기차가 6시 40분에 출발해서, 우리는 5시 전에 일어나야 할 것이다.",
+   "표를 변경할 수 없기 때문에 우리는 늦으면 안 된다.",
+   "이동 시간은 약 세 시간이 걸린다.",
+   "나는 아마 가는 동안 대부분 잠을 잘 것이다.",
+   "도착하면 우리는 호텔에 짐을 맡길 것이다.",
+   "그런 다음 사람들이 너무 많아지기 전에 절 몇 곳을 둘러볼 것이다.",
+   "내 친구는 역 근처에 있는 두부 요리 식당에 가 봐야 한다고 말한다.",
+   "사람이 많을지도 모르지만, 분명 기다릴 만한 가치가 있을 것이다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"We're catching the early train","note":"현재진행형: 정해진 미래 계획","unit":19},
+   {"expr":"It leaves at six forty","note":"현재형: 시간표에 따른 미래","unit":19},
+   {"expr":"we'll have to get up","note":"will have to: 미래의 의무","unit":31},
+   {"expr":"When we arrive","note":"when + 현재형으로 미래 표현","unit":25},
+   {"expr":"we should try","note":"should: ~해 보는 게 좋다(추천)","unit":33},
+   {"expr":"It might be busy","note":"might: ~일지도 모른다","unit":29}
+  ]},
+ {"id":18,"stage":2,"topic":"취미·문화","title":"Board Game Night",
+  "sentences":[
+   "On Saturday, I'm having a board game night for my neighbors.",
+   "We moved into this building last spring, and I still don't know many people.",
+   "So tomorrow I'm going to put a note up in the elevator.",
+   "Nobody has to bring anything, but they can bring snacks if they want.",
+   "I'll set up two tables in the living room.",
+   "Some of my games are quite complicated, so I'll explain the rules first.",
+   "The older couple next door might prefer something simple, like cards.",
+   "We should finish by ten, because the walls are pretty thin.",
+   "If it goes well, maybe it'll become a monthly thing."
+  ],
+  "translations":[
+   "토요일에 나는 이웃들을 위해 보드게임의 밤을 연다.",
+   "우리는 작년 봄에 이 건물로 이사 왔는데, 아직 아는 사람이 많지 않다.",
+   "그래서 내일 엘리베이터에 안내문을 붙일 생각이다.",
+   "아무것도 가져올 필요는 없지만, 원하면 간식을 가져와도 된다.",
+   "거실에 테이블 두 개를 차려 놓을 것이다.",
+   "내 게임 중 몇 개는 꽤 복잡해서, 규칙부터 설명할 것이다.",
+   "옆집 노부부는 카드 게임처럼 간단한 것을 더 좋아할지도 모른다.",
+   "벽이 꽤 얇으니 10시까지는 끝내는 게 좋겠다.",
+   "잘되면 아마 매달 하는 행사가 될 것이다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"I'm having a board game night","note":"현재진행형: 정해진 미래 일정","unit":19},
+   {"expr":"I'm going to put","note":"be going to: 미리 정한 계획","unit":20},
+   {"expr":"Nobody has to bring","note":"have to의 부정 의미: ~할 필요 없다","unit":31},
+   {"expr":"might prefer","note":"might: ~할지도 모른다","unit":29},
+   {"expr":"We should finish","note":"should: ~하는 게 좋다","unit":33},
+   {"expr":"If it goes well","note":"if + 현재형으로 미래 조건","unit":25}
+  ]},
+ {"id":19,"stage":2,"topic":"일상·자기계발","title":"My First 10K",
+  "sentences":[
+   "In three weeks, I'll be running my first ten-kilometer race.",
+   "Six months ago, I couldn't run for more than five minutes.",
+   "Now I'm able to run eight kilometers without stopping.",
+   "My coach says I needn't push myself too hard this week.",
+   "I should rest more and eat properly instead.",
+   "On race day, my parents are coming to watch me.",
+   "I definitely won't win, of course, but that doesn't really matter.",
+   "When I cross the finish line, I'll have proved something to myself.",
+   "After that, who knows, I might even start training for a half marathon."
+  ],
+  "translations":[
+   "3주 후면 나는 첫 10킬로미터 경주를 달리고 있을 것이다.",
+   "6개월 전에 나는 5분 넘게 달리지 못했다.",
+   "지금은 쉬지 않고 8킬로미터를 달릴 수 있다.",
+   "코치는 이번 주에는 너무 무리할 필요가 없다고 말한다.",
+   "대신 더 쉬고 제대로 먹어야 한다.",
+   "경기 당일에는 부모님이 나를 보러 오신다.",
+   "물론 나는 절대 우승하지 못하겠지만, 그건 별로 중요하지 않다.",
+   "결승선을 통과하면, 나는 나 자신에게 무언가를 증명한 셈이 될 것이다.",
+   "그 후에는, 누가 알겠는가, 하프 마라톤 훈련을 시작할지도 모른다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"I'll be running","note":"will be -ing: 미래 시점에 진행 중","unit":24},
+   {"expr":"I'm able to run","note":"be able to: ~할 수 있다","unit":26},
+   {"expr":"I needn't push myself","note":"needn't: ~할 필요가 없다","unit":32},
+   {"expr":"my parents are coming","note":"현재진행형: 정해진 미래 계획","unit":19},
+   {"expr":"I'll have proved","note":"will have p.p.: 그때 이미 완료","unit":24},
+   {"expr":"I might even start","note":"might: ~할지도 모른다","unit":29}
+  ]},
+ {"id":20,"stage":2,"topic":"직장·업무","title":"Starting a New Job",
+  "sentences":[
+   "On Monday, I'm starting a new job at a small design company.",
+   "I'm going to leave home early, because I don't want to be late on my first day.",
+   "I'll probably have to fill in a lot of forms in the morning.",
+   "In the afternoon, my new boss will show me around.",
+   "I may not remember everyone's names at first.",
+   "Should I bring a small gift for the team?",
+   "My friend says it would be a nice way to say hello.",
+   "By the end of the week, I'll have met most of my colleagues.",
+   "I'm sure I'll feel at home soon."
+  ],
+  "translations":[
+   "월요일에 나는 작은 디자인 회사에서 새 일을 시작한다.",
+   "첫날 늦고 싶지 않아서, 나는 일찍 집을 나설 것이다.",
+   "오전에는 아마 많은 서류를 작성해야 할 것이다.",
+   "오후에는 새 상사가 회사를 구경시켜 줄 것이다.",
+   "처음에는 모든 사람의 이름을 기억하지 못할지도 모른다.",
+   "팀원들을 위해 작은 선물을 가져가야 할까?",
+   "내 친구는 그것이 인사하기에 좋은 방법일 거라고 말한다.",
+   "이번 주가 끝날 무렵이면, 나는 동료들 대부분을 만났을 것이다.",
+   "분명 곧 편안해질 것이다."
+  ],
+  "chunks":[[1,3],[4,6],[7,9]],
+  "grammar":[
+   {"expr":"I'm starting a new job","note":"현재진행형: 확정된 미래 일정","unit":19},
+   {"expr":"I'll probably have to fill in","note":"will have to: 미래의 의무","unit":31},
+   {"expr":"I may not remember","note":"may not: ~하지 못할지도 모른다","unit":29},
+   {"expr":"Should I bring","note":"Should I ~?: 조언을 구하는 질문","unit":33},
+   {"expr":"it would be a nice way","note":"would: 가정·추측(~일 것이다)","unit":36},
+   {"expr":"I'll have met","note":"will have p.p.: 그때까지 완료","unit":24}
+  ]}
+]
